@@ -68,4 +68,3 @@ The 43 exclusions comprise 10 merged contacts, 9 leads without usable contact de
 
 [Lifecycle design](docs/lifecycle_design.md) explains the decisions and priorities. [Decisions and operations](docs/decisions.md) covers data quality, trade-offs, monitoring and future rule changes.
 
-The synthetic extracts come from the assignment's ETL-Pipeline branch at commit `bf7a88cc61d7d22a08547261487943364be0ad39`. Keep this project and all exports private.
