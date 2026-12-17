@@ -1,0 +1,3 @@
+*.sql text eol=lf
+data/raw/*.csv -text
+output/**/*.csv text eol=lf
